@@ -93,3 +93,4 @@ The XML should include the following elements:
 ***
 ### Location
 Configuration files are expected to be located in the ‘configuration’ folder in the server’s home directory. Each Hawk instance should have its own configuration file. There are no rules on how the file should be named. It is a good practice to include hawk instance name in the file name for easy recognition. 
+![](images/configurationFilesLocation.PNG)
