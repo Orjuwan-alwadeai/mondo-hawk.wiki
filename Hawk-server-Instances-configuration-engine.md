@@ -1,0 +1,37 @@
+# Hawk Instance configuration engine
+Hawk server includes API to add Hawk instances that are used to index and query models. The configuration engine allows server t to create and configure Hawk instances as per user-created configuration files. The server should be ready to receive to receive user queries upon startup without any interaction from user or clients. 
+Upon startup, Hawk server reads and parses configuration files, and then it creates/updates hawk instances as per configuration files. Hawk server then updates configuration files with any new values that are added to hawk instances during startup. Also, at shutdown, the Hawk server then update configuration files with any new values that are added during operation (usually using thrift API). 
+
+## Configuration Files
+### Format
+Configuration files are XML files that define hawk instance name and its configuration. An XML schema can be found at
+[HawkServerConfigurationSchema.xsd](https://github.com/Orjuwan-alwadeai/mondo-hawk/releases/download/v1.1.0-201708-interim/HawkServerConfigurationSchema.xsd)
+
+The XML should include the following elements:
+
+#### Table 1:	 List of XML elements in configuration file
+
+| Element Name | Parent Element Name| multiplicity | Value | Description | 
+| ------------- | ----------------- | ------------- | -------| -------------| 
+| ‘hawk’ | xml | 1 | None | Root element| 
+| ‘delay’ | ‘hawk’ | 1 | None | Polling configuration| 
+| ‘plugins’| ‘hawk’ | 0-1 | None | List of plugins (to be/that are) enabled| 
+| ‘plugin’| ‘plugins’ | 0-* | None | Plugin name| 
+| ‘metamodels’ | ‘hawk’ | 0-1 | None | List of metamodels (to be/that are) registered| 
+| ‘metamodel’ | ‘metamodels’ | 0-* | None | Metamodel parameters| 
+| ‘repositories’ | ‘hawk’ | 0-1 | None | List of repositories (to be/that are) added| 
+| ‘repository’ | ‘repositories’|  0-* | None | Repository parameters| |
+| ‘derivedAttributes’ | ‘hawk’ | 0-1 | None | List of derived attributes (to be/that are) added| 
+| ‘derivedAttribute’ | ‘derivedAttributes’ | 0-* | None |Derived attribute parameters| 
+| ‘derivation’ | ‘derivedAttribute’ | 0-1 | None | Derivation parameters| 
+| ‘logic’ | ‘derivation’ | 0-1 | CDATA section | An executable expression of the derivation logic in the language specified.| 
+| ‘indexedAttributes’ | ‘hawk’ | 0-1 | None | List of indexed attributes (to be/that are) added| 
+| ‘indexedAttribute’ | ‘indexedAttributes’ | 0-* | None | Indexed attribute parameters| 
+
+#### Table 2:	 ‘hawk’ attributes
+
+|Element Name| Attribute name|Optional/Required |Type|Description|
+|------------|---------------|------------------|----|-----------|
+|‘hawk’      |  ‘name’	| Required |String |The unique name of the new Hawk instance |
+|       |‘backend’ |Required |String |The name of the backend to be used (e.g.org.hawk.orientdb.OrientDatabase, org.hawk.orientdb.RemoteOrientDatabase)|
+
