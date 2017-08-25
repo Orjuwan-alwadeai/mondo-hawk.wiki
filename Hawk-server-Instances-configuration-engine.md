@@ -97,26 +97,23 @@ Configuration files are expected to be located in the ‘configuration’ folder
 
 ### How to use/enable Hawk instance configuration engine
 To setup Hawk server to configure Hawk instances automatically the following should be done:
-1.	Create a configuration file for each instance required to run in the Hawk server. 
-2.	Edit configuration files as required to run in the Hawk server. 
-a.	instance name, backend, delay
-b.	add list of plugins to be enabled
-c.	add metamodel file to location to be registered
-d.	add repositories that are to be indexed 
-e.	add any required derived attributes
-f.	add any required indexed attributes
+##### 1.	Create a configuration file for each instance required to run in the Hawk server. 
+##### 2.	Edit configuration files: 
+* set instance name, backend, delay
+* add list of plugins to be enabled
+* add metamodel file to location to be registered
+* add repositories that are to be indexed 
+* add any required derived attributes
+* add any required indexed attributes
+##### 3.	save the configuration files to the ‘configuration’ folder in the server’s home directory (see figure 1)
+##### 4.	perform any other configuration that are required by Hawk Server and start the server (by following instructions at  [Deploying-and-running-the-server](https://github.com/mondo-project/mondo-hawk/wiki/Deploying-and-running-the-server))
+##### 5.	check if the hawk instances are added and running by typing ‘hawkListInstances’ in the server’s command terminal:
+ ![](images/hawklistinstances.png)
 
-3.	save the configuration files to the ‘configuration’ folder in the server’s home directory (see figure 1)
-4.	perform any other configuration that are required by Hawk Server and start the server (by following instructions at  [Deploying-and-running-the-server](https://github.com/mondo-project/mondo-hawk/wiki/Deploying-and-running-the-server))
-5.	check if the hawk instances that were added to the configuration folder are present and are running by typing ‘hawkListInstances’ in the server’s command terminal:
- 
-6.	The server is ready to receive queries from remote clients
+* The server updates the configuration files at startup and shutdown to include any elements that are added during initialization and/or operation of the Hawk instance either automatically or in response to API calls. 
 
-•	The server updates the configuration files at startup and shutdown to include any elements that are added during initialization and/or operation of the Hawk instance either automatically or in response to API calls. 
-
-•	The configuration files can be edited any time, however, to avoid server to overwrite any changes it is better to stop the server first. For changes to take effect the server needs to be rerun. 
-
-•	Deleting configuration files from the directory will not delete instances from the server. However, the server will not start those instances.
+* The configuration files can be edited any time, however, to avoid server to overwrite any changes it is better to stop the server first. For changes to take effect the server needs to be 
+* Deleting configuration files from the directory will not delete instances from the server. However, the server will not start those instances.
 
  
 
