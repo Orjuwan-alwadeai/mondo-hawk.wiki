@@ -38,8 +38,8 @@ The XML should include the following elements:
 #### Table 3:	 ‘delay’ attributes
 |Element Name| Attribute name|Optional/Required |Type|Description|
 |------------|---------------|------------------|----|-----------|
-|**‘delay’**	|‘min’	|Required	|String	|Minimum delay between periodic synchronization in milliseconds.
-|	|‘max’	|Required	|String	|Maximum delay between periodic synchronization in milliseconds (0 to disable periodic synchronization).|
+|**‘delay’**	|‘min’	|Required	|String	|Minimum delay between periodic synchronization in milliseconds|
+|	|‘max’	|Required	|String	|Maximum delay between periodic synchronization in milliseconds (0 to disable periodic synchronization)|
 
 #### Table 4:	 ‘plugin’ attributes
 
@@ -51,6 +51,15 @@ The XML should include the following elements:
 
 |Element Name| Attribute name|Optional/Required |Type|Description|
 |------------|---------------|------------------|----|-----------|
-|**‘metamodel’**|	‘location’|	Optional|	String|	Location of metamodel file to be registered. |
-|	|‘uri’	|Optional|	String	|Metamodel URI. This value is set automatically by server to list registered metamodels.  |
+|**‘metamodel’**|	‘location’|	Optional|	String|	Location of metamodel file to be registered |
+|	|‘uri’	|Optional|	String	|Metamodel URI. This value is set automatically by server to list registered metamodels  |
 
+#### Table 6:	 ‘repository’ attributes
+
+|Element Name| Attribute name|Optional/Required |Type|Description|
+|------------|---------------|------------------|----|-----------|
+|**‘repository’**|‘location’	|Required|	String|	Location of the repository|
+|            |‘type’|Optional|String| The type of repository available repository types ()|
+|            |‘user’|Optional|String| Username for logging into the VCS|
+|            |‘pass’|Optional|String| Password for logging into the VCS|
+|            |‘frozen’|Optional|String| If the repository is frozen (true/false)|
