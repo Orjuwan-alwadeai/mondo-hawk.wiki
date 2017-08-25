@@ -99,20 +99,22 @@ Configuration files are expected to be located in the ‘configuration’ folder
 To setup Hawk server to configure Hawk instances automatically the following should be done:
 ##### 1.	Create a configuration file for each instance required to run in the Hawk server. 
 ##### 2.	Edit configuration files: 
-* set instance name, backend, delay
-* add list of plugins to be enabled
-* add metamodel file to location to be registered
-* add repositories that are to be indexed 
-* add any required derived attributes
-* add any required indexed attributes
-##### 3.	save the configuration files to the ‘configuration’ folder in the server’s home directory (see figure 1)
-##### 4.	perform any other configuration that are required by Hawk Server and start the server (by following instructions at  [Deploying-and-running-the-server](https://github.com/mondo-project/mondo-hawk/wiki/Deploying-and-running-the-server))
-##### 5.	check if the hawk instances are added and running by typing ‘hawkListInstances’ in the server’s command terminal:
+* Set instance name, backend, delay
+* Add list of plugins to be enabled
+* Add metamodel file to location to be registered
+* Add repositories that are to be indexed 
+* Add any required derived attributes
+* Add any required indexed attributes
+##### 3.	Save the configuration files to the ‘configuration’ folder in the server’s home directory (see figure 1)
+##### 4.	Perform any other configuration that are required by Hawk Server and start the server (by following instructions at  [Deploying-and-running-the-server](https://github.com/mondo-project/mondo-hawk/wiki/Deploying-and-running-the-server))
+##### 5.	Check if the hawk instances are added and running by typing ‘hawkListInstances’ in the server’s command terminal:
  ![](images/hawklistinstances.png)
 
+### Usage Notes
 * The server updates the configuration files at startup and shutdown to include any elements that are added during initialization and/or operation of the Hawk instance either automatically or in response to API calls. 
 
 * The configuration files can be edited any time, however, to avoid server to overwrite any changes it is better to stop the server first. For changes to take effect the server needs to be 
+
 * Deleting configuration files from the directory will not delete instances from the server. However, the server will not start those instances.
 
  
