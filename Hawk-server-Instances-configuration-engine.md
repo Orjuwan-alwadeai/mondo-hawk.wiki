@@ -96,7 +96,8 @@ Configuration files are expected to be located in the ‘configuration’ folder
 ![](images/configurationFilesLocation.PNG)
 
 ### Configuration File Example
-`<?xml version="1.0" encoding="UTF-8"?>
+`
+<?xml version="1.0" encoding="UTF-8"?>
 <hawk 
     backend="org.hawk.orientdb.OrientDatabase" 
     name="instance_1">
