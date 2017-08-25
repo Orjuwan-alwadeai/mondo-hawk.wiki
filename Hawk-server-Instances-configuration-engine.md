@@ -5,9 +5,7 @@ Upon startup, Hawk server reads and parses configuration files, and then it crea
 ## Configuration Files
 ### Format
 Configuration files are XML files that define hawk instance name and its configuration. An XML schema can be found at
-[HawkServerConfigurationSchema.xsd](https://github.com/Orjuwan-alwadeai/mondo-hawk/releases/download/v1.1.0-201708-interim/HawkServerConfigurationSchema.xsd)
-
-[https://github.com/Orjuwan-alwadeai/mondo-hawk/releases/download/v1.1.0-201708-interim/Sample_config_file.xml](Sample Configuration File)
+[HawkServerConfigurationSchema.xsd](https://github.com/Orjuwan-alwadeai/mondo-hawk/releases/download/v1.1.0-201708-interim/HawkServerConfigurationSchema.xsd). A sample configuration file can be found at [Sample Configuration File](https://github.com/Orjuwan-alwadeai/mondo-hawk/releases/download/v1.1.0-201708-interim/Sample_config_file.xml)
 
 
 The XML should include the following elements:
@@ -97,4 +95,6 @@ The XML should include the following elements:
 ### Location
 Configuration files are expected to be located in the ‘configuration’ folder in the server’s home directory. Each Hawk instance should have its own configuration file. There are no rules on how the file should be named. It is a good practice to include hawk instance name in the file name for easy recognition. 
 ![](images/configurationFilesLocation.PNG)
+
+
 
