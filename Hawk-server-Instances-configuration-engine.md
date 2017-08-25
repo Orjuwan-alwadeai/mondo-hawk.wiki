@@ -63,3 +63,15 @@ The XML should include the following elements:
 |            |‘user’|Optional|String| Username for logging into the VCS|
 |            |‘pass’|Optional|String| Password for logging into the VCS|
 |            |‘frozen’|Optional|String| If the repository is frozen (true/false)|
+
+#### Table 7:	‘derivedAttribute’ attributes
+
+|Element Name| Attribute name|Optional/Required |Type|Description|
+|------------|---------------|------------------|----|-----------|
+|**‘derivedAttribute’**|	‘attributeName’	|Required	|String|	The name of the derived attribute|
+||	‘typeName’ |	Required	|String|	The name of the type to which the derived attribute belongs|		
+||‘metamodelUri’|	Required	|String|	The URI of the metamodel to which the de- rived attribute belongs|
+||	‘attributeType’|	Optional	|String|	The (primitive) type of the derived attribute|
+||	‘isOrdered’	|Optional	|String|	A flag specifying whether the order of the values of the derived attribute is significant (only makes sense when isMany=true)|
+||	‘isUnique’	|Optional	|String|	A flag specifying whether the the values of the derived attribute are unique (only makes sense when isMany=true)|
+||	‘isMany’	|Optional	|String|	The multiplicity of the derived attribute|
