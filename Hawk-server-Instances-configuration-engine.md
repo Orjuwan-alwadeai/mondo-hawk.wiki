@@ -75,3 +75,17 @@ The XML should include the following elements:
 ||	‘isOrdered’	|Optional	|String|	A flag specifying whether the order of the values of the derived attribute is significant (only makes sense when isMany=true)|
 ||	‘isUnique’	|Optional	|String|	A flag specifying whether the the values of the derived attribute are unique (only makes sense when isMany=true)|
 ||	‘isMany’	|Optional	|String|	The multiplicity of the derived attribute|
+
+#### Table 8:	 ‘derivation’ attributes
+
+|Element Name| Attribute name|Optional/Required |Type|Description|
+|------------|---------------|------------------|----|-----------|
+|**‘derivation’**	|‘language’|	Required|	String	|The language used to express the derivation logic. Available labguages in Hawk: org.hawk.epsilon.emc.EOLQueryEngine, org.hawk.orientdb.query.OrientSQLQueryEngine, org.hawk.epsilon.emc.EPLQueryEngine |
+
+
+#### Table 9:	 ‘indexedAttribute’ attributes
+|Element Name| Attribute name|Optional/Required |Type|Description|
+|------------|---------------|------------------|----|-----------|
+|**‘indexedAttribute’**|	‘attributeName’|	Required|	String	|The name of the indexed attribute.|
+||	‘typeName’ 	|Required	|String	|The name of the type to which the indexed attribute|
+||	‘metamodelUri’	|Required	|String	|The URI of the metamodel to which the indexed attribute belongs.|
