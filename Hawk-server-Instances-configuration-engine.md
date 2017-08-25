@@ -95,7 +95,7 @@ The XML should include the following elements:
 Configuration files are expected to be located in the ‘configuration’ folder in the server’s home directory. Each Hawk instance should have its own configuration file. There are no rules on how the file should be named. It is a good practice to include hawk instance name in the file name for easy recognition. 
 ![](images/configurationFilesLocation.PNG)
 
-### How to use/enable Hawk instance configuration engine
+## How to use/enable Hawk instance configuration engine
 To setup Hawk server to configure Hawk instances automatically the following should be done:
 ##### 1.	Create a configuration file for each instance required to run in the Hawk server. 
 ##### 2.	Edit configuration files: 
