@@ -118,6 +118,6 @@ To setup Hawk server to configure Hawk instances automatically the following sho
 
 * Deleting configuration files from the directory will not delete instances from the server. However, the server will not start those instances.
 
- 
+* To test Hawk server, refer to [Using-HawkQueryMeasure--to-query-Hawk-instance-running-in-Hawk-Server](https://github.com/Orjuwan-alwadeai/HawkQuerySMMMMeasureLib/wiki/Using-HawkQueryMeasure--to-query-Hawk-instance-running-in-Hawk-Server) 
 
 
