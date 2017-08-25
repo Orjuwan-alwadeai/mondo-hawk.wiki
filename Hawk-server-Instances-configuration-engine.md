@@ -94,3 +94,60 @@ The XML should include the following elements:
 ### Location
 Configuration files are expected to be located in the ‘configuration’ folder in the server’s home directory. Each Hawk instance should have its own configuration file. There are no rules on how the file should be named. It is a good practice to include hawk instance name in the file name for easy recognition. 
 ![](images/configurationFilesLocation.PNG)
+
+### Configuration File Example
+`<?xml version="1.0" encoding="UTF-8"?>
+<hawk 
+    backend="org.hawk.orientdb.OrientDatabase" 
+    name="instance_1">
+
+    <delay 
+        max="512000" 
+        min="5000"/>
+
+    <plugins>
+        <plugin 
+            name="org.hawk.emf.metamodel.EMFMetaModelResourceFactory"/>
+    </plugins>
+    
+    <metamodels>
+        <metamodel 
+            location="C:/Hawk/metamodel_descriptor.xml" 
+            uri=""/>
+    </metamodels>
+
+    <derivedAttributes>
+        <derivedAttribute 
+            attributeName="ownedOperationCount"
+            metamodelUri="modelio://Modeliosoft.Standard/2.0.00"  
+            typeName="Class"
+            attributeType="Integer" 
+            isMany="false" 
+            isOrdered="false" 
+            isUnique="false"/>
+                <derivation 
+                    language="org.hawk.epsilon.emc.EOLQueryEngine">
+                    <logic><![CDATA[
+                        return Class.all.select(c|c.ownedOperationCount > 0).Name;
+                    ]]></logic>
+                </derivation>
+        </derivedAttribute>
+    </derivedAttributes>
+
+    <indexedAttributes>
+        <indexedAttribute 
+            attributeName="Name" 
+            metamodelUri="modelio://Modeliosoft.Standard/2.0.00" 
+            typeName="Class"/>
+    </indexedAttributes>
+
+    <repositories>
+        <repository  
+            location="C:/Hawk/Zoo/"  
+            type="org.hawk.localfolder.LocalFolder"
+            user=""
+            pass=""
+            frozen="false"/>
+    </repositories>
+</hawk>
+`
