@@ -97,17 +97,18 @@ Configuration files are expected to be located in the ‘configuration’ folder
 
 ## How to use/enable Hawk instance configuration engine
 To setup Hawk server to configure Hawk instances automatically the following should be done:
-##### 1.	Create a configuration file for each instance required to run in the Hawk server. 
-##### 2.	Edit configuration files: 
+##### 1.	download the hawk-server-*.zip file for your operating system and architecture of choice from [Hawk Server With Configuration](https://github.com/Orjuwan-alwadeai/mondo-hawk/releases/tag/v1.1.0-201708-interim))
+##### 2.	Create a configuration file for each instance required to run in the Hawk server. 
+##### 3.	Edit configuration files: 
 * Set instance name, backend, delay
 * Add list of plugins to be enabled
 * Add metamodel file to location to be registered
 * Add repositories that are to be indexed 
 * Add any required derived attributes
 * Add any required indexed attributes
-##### 3.	Save the configuration files to the ‘configuration’ folder in the server’s home directory (see figure 1)
-##### 4.	Perform any other configuration that are required by Hawk Server and start the server (by following instructions at  [Deploying-and-running-the-server](https://github.com/mondo-project/mondo-hawk/wiki/Deploying-and-running-the-server))
-##### 5.	Check if the hawk instances are added and running by typing ‘hawkListInstances’ in the server’s command terminal:
+##### 4.	Save the configuration files to the ‘configuration’ folder in the server’s home directory (see figure 1)
+##### 5.	Perform any other configuration that are required by Hawk Server and start the server (by following instructions at  [Deploying-and-running-the-server](https://github.com/mondo-project/mondo-hawk/wiki/Deploying-and-running-the-server))
+##### 6.	Check if the hawk instances are added and running by typing ‘hawkListInstances’ in the server’s command terminal:
  ![](images/hawklistinstances.png)
 
 ### Usage Notes
