@@ -32,6 +32,25 @@ The XML should include the following elements:
 
 |Element Name| Attribute name|Optional/Required |Type|Description|
 |------------|---------------|------------------|----|-----------|
-|‘hawk’      |  ‘name’	| Required |String |The unique name of the new Hawk instance |
+|**‘hawk’**      |  ‘name’	| Required |String |The unique name of the new Hawk instance |
 |       |‘backend’ |Required |String |The name of the backend to be used (e.g.org.hawk.orientdb.OrientDatabase, org.hawk.orientdb.RemoteOrientDatabase)|
+
+#### Table 3:	 ‘delay’ attributes
+|Element Name| Attribute name|Optional/Required |Type|Description|
+|------------|---------------|------------------|----|-----------|
+|**‘delay’**	|‘min’	|Required	|String	|Minimum delay between periodic synchronization in milliseconds.
+|	|‘max’	|Required	|String	|Maximum delay between periodic synchronization in milliseconds (0 to disable periodic synchronization).|
+
+#### Table 4:	 ‘plugin’ attributes
+
+|Element Name| Attribute name|Optional/Required |Type|Description|
+|------------|---------------|------------------|----|-----------|
+|**‘plugin’**	|‘name’	|Required	|String|	e.g. (org.hawk.modelio.exml.listeners.ModelioGraphChangeListener, org.hawk.modelio.exml.metamodel.ModelioMetaModelResourceFactory, org.hawk.modelio.exml.model.ModelioModelResourceFactory)|
+
+#### Table 5:	 ‘metamodel’ attributes
+
+|Element Name| Attribute name|Optional/Required |Type|Description|
+|------------|---------------|------------------|----|-----------|
+|**‘metamodel’**|	‘location’|	Optional|	String|	Location of metamodel file to be registered. |
+|	|‘uri’	|Optional|	String	|Metamodel URI. This value is set automatically by server to list registered metamodels.  |
 
