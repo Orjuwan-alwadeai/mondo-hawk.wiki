@@ -1,11 +1,11 @@
-# Hawk Instance configuration engine
 Hawk server includes API to add Hawk instances that are used to index and query models. The configuration engine allows server t to create and configure Hawk instances as per user-created configuration files. The server should be ready to receive to receive user queries upon startup without any interaction from user or clients. 
 Upon startup, Hawk server reads and parses configuration files, and then it creates/updates hawk instances as per configuration files. Hawk server then updates configuration files with any new values that are added to hawk instances during startup. Also, at shutdown, the Hawk server then update configuration files with any new values that are added during operation (usually using thrift API). 
 
 ## Configuration Files
 ### Format
 Configuration files are XML files that define hawk instance name and its configuration. An XML schema can be found at
-[HawkServerConfigurationSchema.xsd](https://github.com/Orjuwan-alwadeai/mondo-hawk/releases/download/v1.1.0-201708-interim/HawkServerConfigurationSchema.xsd)
+[HawkServerConfigurationSchema.xsd](https://github.com/Orjuwan-alwadeai/mondo-hawk/releases/download/v1.1.0-201708-interim/HawkServerConfigurationSchema.xsd). A sample configuration file can be found at [Sample Configuration File](https://github.com/Orjuwan-alwadeai/mondo-hawk/releases/download/v1.1.0-201708-interim/Sample_config_file.xml)
+
 
 The XML should include the following elements:
 
@@ -93,3 +93,30 @@ The XML should include the following elements:
 ***
 ### Location
 Configuration files are expected to be located in the ‘configuration’ folder in the server’s home directory. Each Hawk instance should have its own configuration file. There are no rules on how the file should be named. It is a good practice to include hawk instance name in the file name for easy recognition. 
+![](images/configurationFilesLocation.PNG)
+
+### How to use/enable Hawk instance configuration engine
+To setup Hawk server to configure Hawk instances automatically the following should be done:
+##### 1.	Create a configuration file for each instance required to run in the Hawk server. 
+##### 2.	Edit configuration files: 
+* Set instance name, backend, delay
+* Add list of plugins to be enabled
+* Add metamodel file to location to be registered
+* Add repositories that are to be indexed 
+* Add any required derived attributes
+* Add any required indexed attributes
+##### 3.	Save the configuration files to the ‘configuration’ folder in the server’s home directory (see figure 1)
+##### 4.	Perform any other configuration that are required by Hawk Server and start the server (by following instructions at  [Deploying-and-running-the-server](https://github.com/mondo-project/mondo-hawk/wiki/Deploying-and-running-the-server))
+##### 5.	Check if the hawk instances are added and running by typing ‘hawkListInstances’ in the server’s command terminal:
+ ![](images/hawklistinstances.png)
+
+### Usage Notes
+* The server updates the configuration files at startup and shutdown to include any elements that are added during initialization and/or operation of the Hawk instance either automatically or in response to API calls. 
+
+* The configuration files can be edited any time, however, to avoid server to overwrite any changes it is better to stop the server first. For changes to take effect the server needs to be 
+
+* Deleting configuration files from the directory will not delete instances from the server. However, the server will not start those instances.
+
+ 
+
+
