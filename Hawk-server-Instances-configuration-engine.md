@@ -103,7 +103,7 @@ Configuration files are expected to be located in the ‘configuration’ folder
 To setup Hawk server to configure Hawk instances automatically the following should be done:
 
 
-### **You can also look at screencast at: [Use Hawk Server to auto-configure & start Hawk Instances](https://youtu.be/swAgG8v-lLU)**
+### **A screencast/video tutorial is also available at: [Use Hawk Server to auto-configure & start Hawk Instances](https://youtu.be/swAgG8v-lLU)**
 
 ##### 1.	Download the hawk-server-*.zip file for your operating system and architecture of choice from [Hawk Server With Configuration](https://github.com/Orjuwan-alwadeai/mondo-hawk/releases/tag/v1.1.0-201708-interim))
 ##### 2.	Create a configuration file for each instance required to run in the Hawk server. 
