@@ -116,9 +116,9 @@ To setup Hawk server to configure Hawk instances automatically the following sho
  ![](images/hawklistinstances.png)
 
 ### Usage Notes
-* ~~The server updates the configuration files at startup and shutdown to include any elements that are added during initialization and/or operation of the Hawk instance either automatically or in response to API calls. ~~
+* ~~The server updates the configuration files at startup and shutdown to include any elements that are added during initialization and/or operation of the Hawk instance either automatically or in response to API calls.~~
 
-* ~~The configuration files can be edited any time, however, to avoid server to overwrite any changes it is better to stop the server first. For changes to take effect the server needs to be ~~
+* ~~The configuration files can be edited any time, however, to avoid server to overwrite any changes it is better to stop the server first. For changes to take effect the server needs to be.~~
 
 * Deleting configuration files from the directory will not delete instances from the server. However, the server will not start those instances.
 
