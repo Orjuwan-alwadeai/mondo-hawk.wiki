@@ -1,9 +1,9 @@
 Hawk server includes API to add Hawk instances that are used to index and query models. The configuration engine allows the server to create and configure Hawk instances as per user-created configuration files. The server should be ready to receive user queries upon startup without any interaction from user or clients. 
 Upon startup, Hawk server reads and parses configuration files, and then it creates/updates hawk instances as per configuration files. 
 
+### DELETE
 NOTE: Hawk server then updates configuration files with any new values that are added to hawk instances during startup. at shutdown, the Hawk server also updates configuration files with any new values that are added during operation (usually using thrift API).
-***
-
+### DELETE
 Hawk server no longer writes to configuration files. if an instance configuration changes during operation, this configuration is persisted through the current HawkConfig mechanism.  Configuration files will not overwrite any of the changed settings. The only exception is the polling min/max which will revert to config file settings if a server is restarted.
 
 ## Configuration Files
