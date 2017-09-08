@@ -1,9 +1,8 @@
 Hawk server includes API to add Hawk instances that are used to index and query models. The configuration engine allows the server to create and configure Hawk instances as per user-created configuration files. The server should be ready to receive user queries upon startup without any interaction from user or clients. 
 Upon startup, Hawk server reads and parses configuration files, and then it creates/updates hawk instances as per configuration files. 
 
-### DELETE
-NOTE: Hawk server then updates configuration files with any new values that are added to hawk instances during startup. at shutdown, the Hawk server also updates configuration files with any new values that are added during operation (usually using thrift API).
-### DELETE
+
+NOTE: ~~Hawk server then updates configuration files with any new values that are added to hawk instances during startup. at shutdown, the Hawk server also updates configuration files with any new values that are added during operation (usually using thrift API).~~
 Hawk server no longer writes to configuration files. if an instance configuration changes during operation, this configuration is persisted through the current HawkConfig mechanism.  Configuration files will not overwrite any of the changed settings. The only exception is the polling min/max which will revert to config file settings if a server is restarted.
 
 ## Configuration Files
@@ -57,7 +56,7 @@ The XML should include the following elements:
 |Element Name| Attribute name|Optional/Required |Type|Description|
 |------------|---------------|------------------|----|-----------|
 |**‘metamodel’**|	‘location’|	Optional|	String|	Location of metamodel file to be registered |
-|	|‘uri’	|Optional|	String	|Metamodel URI. This value is set automatically by server to list registered metamodels  |
+|	|~~‘uri’~~	|~~Optional~~|	~~String~~	|~~Metamodel URI. This value is set automatically by server to list registered metamodels~~  |
 
 #### Table 6:	 ‘repository’ attributes
 
@@ -117,9 +116,9 @@ To setup Hawk server to configure Hawk instances automatically the following sho
  ![](images/hawklistinstances.png)
 
 ### Usage Notes
-* The server updates the configuration files at startup and shutdown to include any elements that are added during initialization and/or operation of the Hawk instance either automatically or in response to API calls. 
+* ~~The server updates the configuration files at startup and shutdown to include any elements that are added during initialization and/or operation of the Hawk instance either automatically or in response to API calls. ~~
 
-* The configuration files can be edited any time, however, to avoid server to overwrite any changes it is better to stop the server first. For changes to take effect the server needs to be 
+* ~~The configuration files can be edited any time, however, to avoid server to overwrite any changes it is better to stop the server first. For changes to take effect the server needs to be ~~
 
 * Deleting configuration files from the directory will not delete instances from the server. However, the server will not start those instances.
 
